@@ -1,0 +1,16 @@
+C:\Users\admin\source\repos\WinFormsApp27\WinFormsApp27\obj\Debug\net10.0-windows\WinFormApps27.frmDeviceManager.resources
+C:\Users\admin\source\repos\WinFormsApp27\WinFormsApp27\obj\Debug\net10.0-windows\WinFormsApp27.csproj.GenerateResource.cache
+C:\Users\admin\source\repos\WinFormsApp27\WinFormsApp27\obj\Debug\net10.0-windows\WinFormsApp27.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\admin\source\repos\WinFormsApp27\WinFormsApp27\obj\Debug\net10.0-windows\WinFormsApp27.AssemblyInfoInputs.cache
+C:\Users\admin\source\repos\WinFormsApp27\WinFormsApp27\obj\Debug\net10.0-windows\WinFormsApp27.AssemblyInfo.cs
+C:\Users\admin\source\repos\WinFormsApp27\WinFormsApp27\obj\Debug\net10.0-windows\WinFormsApp27.csproj.CoreCompileInputs.cache
+C:\Users\admin\source\repos\WinFormsApp27\WinFormsApp27\bin\Debug\net10.0-windows\WinFormsApp27.exe
+C:\Users\admin\source\repos\WinFormsApp27\WinFormsApp27\bin\Debug\net10.0-windows\WinFormsApp27.deps.json
+C:\Users\admin\source\repos\WinFormsApp27\WinFormsApp27\bin\Debug\net10.0-windows\WinFormsApp27.runtimeconfig.json
+C:\Users\admin\source\repos\WinFormsApp27\WinFormsApp27\bin\Debug\net10.0-windows\WinFormsApp27.dll
+C:\Users\admin\source\repos\WinFormsApp27\WinFormsApp27\bin\Debug\net10.0-windows\WinFormsApp27.pdb
+C:\Users\admin\source\repos\WinFormsApp27\WinFormsApp27\obj\Debug\net10.0-windows\WinFormsApp27.dll
+C:\Users\admin\source\repos\WinFormsApp27\WinFormsApp27\obj\Debug\net10.0-windows\refint\WinFormsApp27.dll
+C:\Users\admin\source\repos\WinFormsApp27\WinFormsApp27\obj\Debug\net10.0-windows\WinFormsApp27.pdb
+C:\Users\admin\source\repos\WinFormsApp27\WinFormsApp27\obj\Debug\net10.0-windows\WinFormsApp27.genruntimeconfig.cache
+C:\Users\admin\source\repos\WinFormsApp27\WinFormsApp27\obj\Debug\net10.0-windows\ref\WinFormsApp27.dll
